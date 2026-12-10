@@ -250,7 +250,7 @@ jobs:
       - name: 9. Composer, NPM, Optimize, Migrate & Seed
         run: |
           cd /home/runner/h-dashboard
-          composer update --no-interaction
+          composer install --no-interaction
           npm update
           # APP_KEY: step 7 re-copies the tracked .env template over .env on every
           # run, and that template ships APP_KEY blank since #953 — without a key
